@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Conditional Statement</h1>
+
+    <script>
+        // check if a number from users input is even or odd
+        // get a number from input check if its divisible by both 5 and 7
+        let num1=prompt("enter your number")
+        if(num1%5==0 && num1%7==0){
+            console.log(`${num1} is divisible by both 5 and 7`)
+
+        }
+        else{
+            console.log('is not divisible by both 5 and 7')
+        }
+        // take 4 inputs from the user find the largest
+        let num = Number(prompt('enter first number'))
+        let num2 = Number(prompt('enter second number'))
+        let num3 = Number(prompt('enter third number'))
+        let num4 = Number(prompt('enter fourth number'))
+        let res = 0
+        if (num > num2 && num > num3 && num > num4) {
+            res = `${num} is the largest number`
+        }
+        else if (num2 > num && num2 > num3 && num2 > num4) {
+            res = `${num2} is the largest number`
+        }
+        else if (num3 > num && num3 > num2 && num3 > num4) {
+            res = `${num3} is the largest`
+        }
+        else {
+            res = `${num4} is the largest`
+        }
+        console.log(res)
+    </script>
+</body>
+
+</html>
